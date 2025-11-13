@@ -10,6 +10,7 @@ function Header() {
   const closeHour = 22;
   const isOpen = hour >= openHour && hour < closeHour;
 
+  
   return (
     <header className="header">
       <h1>Naufal’s Pizza Place</h1>
